@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="0" y="0" width="860" height="420" fill="#ffffff"/>
+  <text x="430" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1a1a">PPPoE Sahte Sunucu Yöntemi — Nasıl Çalışır?</text>
+
+  <!-- ONT (disconnected) -->
+  <rect x="40" y="80" width="150" height="70" rx="10" fill="#f0f0f0" stroke="#bbbbbb" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="115" y="112" text-anchor="middle" font-size="15" font-weight="600" fill="#888">ONT</text>
+  <text x="115" y="134" text-anchor="middle" font-size="12" fill="#aa0000">(bağlı değil)</text>
+  <line x1="150" y1="90" x2="190" y2="140" stroke="#cc0000" stroke-width="3"/>
+  <line x1="190" y1="90" x2="150" y2="140" stroke="#cc0000" stroke-width="3"/>
+
+  <!-- Modem -->
+  <rect x="120" y="220" width="210" height="110" rx="12" fill="#e8f0fe" stroke="#4285f4" stroke-width="2.5"/>
+  <text x="225" y="258" text-anchor="middle" font-size="17" font-weight="700" fill="#1a3a6b">MODEM</text>
+  <text x="225" y="282" text-anchor="middle" font-size="13" fill="#1a3a6b">PPPoE istemcisi</text>
+  <text x="225" y="304" text-anchor="middle" font-size="12" fill="#555">(şifreyi biliyor)</text>
+
+  <!-- PC -->
+  <rect x="540" y="220" width="250" height="110" rx="12" fill="#e6f4ea" stroke="#34a853" stroke-width="2.5"/>
+  <text x="665" y="258" text-anchor="middle" font-size="17" font-weight="700" fill="#14532d">BİLGİSAYAR</text>
+  <text x="665" y="282" text-anchor="middle" font-size="13" fill="#14532d">sahte PPPoE sunucusu</text>
+  <text x="665" y="304" text-anchor="middle" font-size="12" fill="#555">(şifreyi yakalar)</text>
+
+  <!-- Ethernet cable between modem and PC -->
+  <line x1="330" y1="275" x2="540" y2="275" stroke="#333" stroke-width="3"/>
+  <text x="435" y="267" text-anchor="middle" font-size="11" fill="#333">Ethernet</text>
+
+  <!-- Steps -->
+  <g font-size="13" fill="#1a1a1a">
+    <text x="435" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#333">El sıkışma adımları</text>
+    <text x="360" y="140">1) PADI  →</text>
+    <text x="500" y="140" text-anchor="end">←  2) PADO</text>
+    <text x="360" y="162">3) PADR  →</text>
+    <text x="500" y="162" text-anchor="end">←  4) PADS</text>
+    <text x="360" y="184">5) LCP  →</text>
+    <text x="520" y="184" text-anchor="end" fill="#aa6600">(PAP'a düşürülür)</text>
+    <text x="360" y="206" font-weight="700" fill="#b00020">6) PAP: kullanıcı + ŞİFRE  →  (düz metin!)</text>
+  </g>
+
+  <!-- Result -->
+  <rect x="300" y="360" width="260" height="42" rx="21" fill="#fff4e5" stroke="#f9a825" stroke-width="2"/>
+  <text x="430" y="387" text-anchor="middle" font-size="16" font-weight="700" fill="#8a5a00">🔑 Şifre yakalandı → dosyaya yazıldı</text>
+</svg>

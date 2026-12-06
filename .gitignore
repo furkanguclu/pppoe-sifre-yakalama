@@ -1,0 +1,16 @@
+# Yakalanan kimlik bilgileri - ASLA repoya yuklenmesin!
+credentials.txt
+pppoe-sonuc.txt
+PPPoE-SONUC.txt
+*sonuc*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Isletim sistemi
+Thumbs.db
+desktop.ini
+.DS_Store

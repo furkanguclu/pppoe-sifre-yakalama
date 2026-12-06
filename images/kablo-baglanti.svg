@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="0" y="0" width="860" height="460" fill="#ffffff"/>
+  <text x="430" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1a1a">Kablo Bağlantısı</text>
+
+  <!-- ============ ONCE (normal) ============ -->
+  <text x="430" y="70" text-anchor="middle" font-size="16" font-weight="700" fill="#34a853">ÖNCE (normal durum)</text>
+
+  <!-- ONT -->
+  <rect x="60" y="95" width="120" height="60" rx="10" fill="#f0f0f0" stroke="#999" stroke-width="2"/>
+  <text x="120" y="130" text-anchor="middle" font-size="14" font-weight="600" fill="#555">ONT</text>
+  <!-- Modem -->
+  <rect x="370" y="90" width="140" height="70" rx="10" fill="#e8f0fe" stroke="#4285f4" stroke-width="2.5"/>
+  <text x="440" y="120" text-anchor="middle" font-size="15" font-weight="700" fill="#1a3a6b">MODEM</text>
+  <text x="440" y="140" text-anchor="middle" font-size="11" fill="#555">WAN + LAN</text>
+  <!-- PC -->
+  <rect x="690" y="95" width="120" height="60" rx="10" fill="#e6f4ea" stroke="#34a853" stroke-width="2.5"/>
+  <text x="750" y="130" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d">PC</text>
+  <!-- cables -->
+  <line x1="180" y1="125" x2="370" y2="118" stroke="#333" stroke-width="3"/>
+  <text x="275" y="110" text-anchor="middle" font-size="11" fill="#333">fiber→ONT→WAN</text>
+  <line x1="510" y1="130" x2="690" y2="125" stroke="#333" stroke-width="3"/>
+  <text x="600" y="117" text-anchor="middle" font-size="11" fill="#333">LAN→PC</text>
+  <text x="440" y="185" text-anchor="middle" font-size="12" fill="#34a853">✓ İnternet var</text>
+
+  <!-- divider -->
+  <line x1="40" y1="225" x2="820" y2="225" stroke="#ddd" stroke-width="1.5"/>
+
+  <!-- ============ SONRA (yakalama) ============ -->
+  <text x="430" y="265" text-anchor="middle" font-size="16" font-weight="700" fill="#b00020">YAKALAMA SIRASINDA</text>
+
+  <!-- ONT disconnected -->
+  <rect x="60" y="290" width="120" height="60" rx="10" fill="#f0f0f0" stroke="#bbb" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="120" y="318" text-anchor="middle" font-size="14" font-weight="600" fill="#999">ONT</text>
+  <text x="120" y="338" text-anchor="middle" font-size="10" fill="#aa0000">boşta</text>
+  <line x1="150" y1="298" x2="190" y2="342" stroke="#cc0000" stroke-width="2.5"/>
+  <line x1="190" y1="298" x2="150" y2="342" stroke="#cc0000" stroke-width="2.5"/>
+
+  <!-- Modem -->
+  <rect x="340" y="285" width="140" height="70" rx="10" fill="#e8f0fe" stroke="#4285f4" stroke-width="2.5"/>
+  <text x="410" y="315" text-anchor="middle" font-size="15" font-weight="700" fill="#1a3a6b">MODEM</text>
+  <text x="410" y="335" text-anchor="middle" font-size="11" fill="#555">WAN portu</text>
+
+  <!-- PC -->
+  <rect x="660" y="290" width="150" height="60" rx="10" fill="#e6f4ea" stroke="#34a853" stroke-width="2.5"/>
+  <text x="735" y="318" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d">PC</text>
+  <text x="735" y="337" text-anchor="middle" font-size="10" fill="#14532d">yakalama</text>
+
+  <!-- cable modem WAN -> PC -->
+  <line x1="480" y1="320" x2="660" y2="320" stroke="#b00020" stroke-width="3.5"/>
+  <text x="570" y="310" text-anchor="middle" font-size="11" font-weight="600" fill="#b00020">WAN → PC</text>
+
+  <text x="430" y="385" text-anchor="middle" font-size="12" fill="#b00020">✗ İnternet geçici gider (yakalama bitince kabloyu geri tak)</text>
+
+  <!-- note -->
+  <rect x="150" y="405" width="560" height="38" rx="19" fill="#fff4e5" stroke="#f9a825" stroke-width="1.5"/>
+  <text x="430" y="429" text-anchor="middle" font-size="12.5" fill="#8a5a00">ONT'den çıkardığın kablonun ucunu PC'ye tak — diğer ucu modemin WAN'ında kalsın</text>
+</svg>
